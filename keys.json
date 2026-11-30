@@ -1,0 +1,9 @@
+{
+  "mod:t3-links": {
+    "cmd-t": "t3-chrome.surface-menu",
+    "cmd-w": "t3-links.close",
+    "ctrl-alt-shift-x": "t3-links.close",
+    "cmd-shift-w": "t3-links.close:menu",
+    "ctrl-alt-x": "t3-links.close:menu"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "place": "none",
+  "title": "Links",
+  "focusable": true,
+  "link_handlers": [
+    {
+      "kind": "url",
+      "pattern": "^https?://github\\.com/[^/\\s]+/[^/\\s]+/(?:pull|issues)/\\d+"
+    }
+  ]
+}
